@@ -1,7 +1,7 @@
 
 ## OpenXR Loader 
 * Release
-  * MavenCentral: https://central.sonatype.com/artifact/org.khronos.openxr/openxr_loader_for_android?smo=true
+  * MavenCentral: https://central.sonatype.com/artifact/org.khronos.openxr/openxr_loader_for_android/1.1.40
   * [OpenXR-SDK Release](https://github.com/KhronosGroup/OpenXR-SDK/releases/tag/release-1.1.40)
   * [OpenXR-SDK Source Release](https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/release-1.1.40)
 
