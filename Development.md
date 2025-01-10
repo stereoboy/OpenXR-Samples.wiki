@@ -1,5 +1,9 @@
 
 ## OpenXR Loader 
+* Release
+  * [OpenXR-SDK Release](https://github.com/KhronosGroup/OpenXR-SDK/releases/tag/release-1.1.40)
+  * [OpenXR-SDK Source Release](https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/release-1.1.40)
+
 `Meta-OpenXR-SDK/Samples/XrSamples/XrControllers/Projects/Android/build.gradle`
 ```
 dependencies {
